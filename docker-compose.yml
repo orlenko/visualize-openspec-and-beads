@@ -1,0 +1,11 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      # Mount the parent projects directory to scan for OpenSpec projects
+      - ${PROJECTS_DIR:-../..}:/projects:ro
+    environment:
+      - PROJECTS_ROOT=/projects
+    restart: unless-stopped
