@@ -1,3 +1,7 @@
+## UPDATE on Jan 22, 2026
+
+Beads seem no longer necessary, unless you use other tools relying on them: https://x.com/trq212/status/2014480496013803643
+
 # beads-visualizer
 
 Visual dashboard for monitoring [beads](https://github.com/beads-project/beads) issues and [OpenSpec](https://github.com/openspec-project/openspec) specifications.
